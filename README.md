@@ -200,6 +200,7 @@
 
 ### Orchestrators
 
+- [AgentPulse](https://github.com/jstuart0/agentpulse) by [jstuart0](https://github.com/jstuart0) - Self-hosted command center for Claude Code (and Codex CLI) sessions across all your machines. Real-time dashboard with chat-style prompt history, full-text + semantic vector search across every past conversation, managed launches with templates, an AI watcher that proposes interventions on stuck or risky sessions, and optional human-in-the-loop approvals over Telegram. Doubles as external memory: when a fresh Claude session has no context, search past conversations by meaning and paste the relevant history back in.
 - [Auto-Claude](https://github.com/AndyMik90/Auto-Claude) by [AndyMik90](https://github.com/AndyMik90) - Autonomous multi-agent coding framework for Claude Code (Claude Agent SDK) that integrates the full SDLC - "plans, builds, and validates software for you". Features a slick kanban-style UI and a well-designed but not over-engineered agent orchestration system.
 - [Claude Code Flow](https://github.com/ruvnet/claude-code-flow) by [ruvnet](https://github.com/ruvnet) - This mode serves as a code-first orchestration layer, enabling Claude to write, edit, test, and optimize code autonomously across recursive agent cycles.
 - [Claude Squad](https://github.com/smtg-ai/claude-squad) by [smtg-ai](https://github.com/smtg-ai) - Claude Squad is a terminal app that manages multiple Claude Code, Codex (and other local agents including Aider) in separate workspaces, allowing you to work on multiple tasks simultaneously.
